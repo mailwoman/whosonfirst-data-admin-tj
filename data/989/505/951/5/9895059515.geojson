@@ -9,6 +9,18 @@
     "geom:bbox":"69.05562,39.70819,69.05562,39.70819",
     "geom:latitude":39.70819,
     "geom:longitude":69.05562,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Navobod",
+    "gn:country_code":"TJ",
+    "gn:dem":1640,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413252,
+    "gn:latitude":39.70819,
+    "gn:longitude":69.05562,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Navobod",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091916615 (Ghonchi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413252: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413252"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059515,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Navobod",
     "wof:parent_id":1091916615,
     "wof:placetype":"locality",

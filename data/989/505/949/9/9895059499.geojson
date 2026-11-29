@@ -9,6 +9,18 @@
     "geom:bbox":"70.79267,39.05008,70.79267,39.05008",
     "geom:latitude":39.05008,
     "geom:longitude":70.79267,
+    "gn:admin1_code":"RR",
+    "gn:asciiname":"Ganishob",
+    "gn:country_code":"TJ",
+    "gn:dem":2190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503596,
+    "gn:latitude":39.05008,
+    "gn:longitude":70.79267,
+    "gn:modification_date":"2022-12-28",
+    "gn:name":"Ganishob",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918037 (Tojikobod), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503596: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503596"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059499,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Ganishob",
     "wof:parent_id":1091918037,
     "wof:placetype":"locality",

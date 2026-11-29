@@ -9,6 +9,18 @@
     "geom:bbox":"68.77775,38.60276,68.77775,38.60276",
     "geom:latitude":38.60276,
     "geom:longitude":68.77775,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Zargar",
+    "gn:country_code":"TJ",
+    "gn:dem":871,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13264654,
+    "gn:latitude":38.60276,
+    "gn:longitude":68.77775,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Zargar",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678917 (Dushanbe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264654: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264654"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059508,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Zargar",
     "wof:parent_id":85678917,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"68.77134,38.59445,68.77134,38.59445",
     "geom:latitude":38.59445,
     "geom:longitude":68.77134,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Buni Hisorak",
+    "gn:country_code":"TJ",
+    "gn:dem":825,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13264655,
+    "gn:latitude":38.59445,
+    "gn:longitude":68.77134,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Buni Hisorak",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678917 (Dushanbe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264655"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059509,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Buni Hisorak",
     "wof:parent_id":85678917,
     "wof:placetype":"locality",

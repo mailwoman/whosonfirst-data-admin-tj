@@ -9,7 +9,19 @@
     "geom:bbox":"68.98987,38.55571,68.98987,38.55571",
     "geom:latitude":38.55571,
     "geom:longitude":68.98987,
+    "gn:admin1_code":"RR",
+    "gn:asciiname":"Shhriston",
+    "gn:country_code":"TJ",
+    "gn:dem":846,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13513025,
+    "gn:latitude":38.55571,
+    "gn:longitude":68.98987,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Shhriston",
     "gn:population":4029,
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091917077 (Vahdat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13513025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13513025"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895059516,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Shhriston",
     "wof:parent_id":1091917077,
     "wof:placetype":"locality",

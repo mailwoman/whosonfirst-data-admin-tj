@@ -9,6 +9,18 @@
     "geom:bbox":"68.69358,38.48209,68.69358,38.48209",
     "geom:latitude":38.48209,
     "geom:longitude":68.69358,
+    "gn:admin1_code":"RR",
+    "gn:asciiname":"Hazora",
+    "gn:country_code":"TJ",
+    "gn:dem":716,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13513028,
+    "gn:latitude":38.48209,
+    "gn:longitude":68.69358,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Hazora",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918381 (Rudaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13513028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13513028"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059519,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Hazora",
     "wof:parent_id":1091918381,
     "wof:placetype":"locality",
