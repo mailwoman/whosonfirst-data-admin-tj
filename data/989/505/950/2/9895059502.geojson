@@ -9,6 +9,18 @@
     "geom:bbox":"68.78444,38.60603,68.78444,38.60603",
     "geom:latitude":38.60603,
     "geom:longitude":68.78444,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Mahallai Firuz",
+    "gn:country_code":"TJ",
+    "gn:dem":918,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13264646,
+    "gn:latitude":38.60603,
+    "gn:longitude":68.78444,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Mahallai Firuz",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678917 (Dushanbe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264646"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059502,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Mahallai Firuz",
     "wof:parent_id":85678917,
     "wof:placetype":"locality",

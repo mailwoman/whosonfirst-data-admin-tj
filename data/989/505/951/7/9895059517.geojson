@@ -9,6 +9,18 @@
     "geom:bbox":"68.71236,38.46118,68.71236,38.46118",
     "geom:latitude":38.46118,
     "geom:longitude":68.71236,
+    "gn:admin1_code":"RR",
+    "gn:asciiname":"Daryoobod",
+    "gn:country_code":"TJ",
+    "gn:dem":707,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13513026,
+    "gn:latitude":38.46118,
+    "gn:longitude":68.71236,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Daryoobod",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918381 (Rudaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13513026: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13513026"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059517,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Daryoobod",
     "wof:parent_id":1091918381,
     "wof:placetype":"locality",

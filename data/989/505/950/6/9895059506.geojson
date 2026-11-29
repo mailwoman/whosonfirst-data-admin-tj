@@ -9,6 +9,18 @@
     "geom:bbox":"68.78917,38.61614,68.78917,38.61614",
     "geom:latitude":38.61614,
     "geom:longitude":68.78917,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Amirshoev",
+    "gn:country_code":"TJ",
+    "gn:dem":962,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264650,
+    "gn:latitude":38.61614,
+    "gn:longitude":68.78917,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Amirshoev",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918381 (Rudaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264650"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059506,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Amirshoev",
     "wof:parent_id":1091918381,
     "wof:placetype":"locality",

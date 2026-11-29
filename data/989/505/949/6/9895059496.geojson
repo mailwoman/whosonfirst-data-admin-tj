@@ -9,6 +9,18 @@
     "geom:bbox":"68.64795,37.4677,68.64795,37.4677",
     "geom:latitude":37.4677,
     "geom:longitude":68.64795,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Qumsangir",
+    "gn:country_code":"TJ",
+    "gn:dem":401,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1475259,
+    "gn:latitude":37.4677,
+    "gn:longitude":68.64795,
+    "gn:modification_date":"2013-09-09",
+    "gn:name":"Qumsangir",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091917079 (Jaloliddini Rumi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1475259: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1475259"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059496,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Qumsangir",
     "wof:parent_id":1091917079,
     "wof:placetype":"locality",

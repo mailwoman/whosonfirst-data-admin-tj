@@ -9,6 +9,18 @@
     "geom:bbox":"71.52259,37.58478,71.52259,37.58478",
     "geom:latitude":37.58478,
     "geom:longitude":71.52259,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Vahdat",
+    "gn:country_code":"TJ",
+    "gn:dem":2292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719643,
+    "gn:latitude":37.58478,
+    "gn:longitude":71.52259,
+    "gn:modification_date":"2024-01-31",
+    "gn:name":"Vahdat",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091917883 (Shughnon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719643"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059500,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Vahdat",
     "wof:parent_id":1091917883,
     "wof:placetype":"locality",

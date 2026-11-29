@@ -9,6 +9,19 @@
     "geom:bbox":"68.18644,37.40973,68.18644,37.40973",
     "geom:latitude":37.40973,
     "geom:longitude":68.18644,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"8221255",
+    "gn:asciiname":"Qubodiyon",
+    "gn:country_code":"TJ",
+    "gn:dem":402,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1221583,
+    "gn:latitude":37.40973,
+    "gn:longitude":68.18644,
+    "gn:modification_date":"2016-09-08",
+    "gn:name":"Qubodiyon",
+    "gn:timezone":"Asia/Dushanbe",
     "iso:country":"TJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091916975 (Qubodiyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1221583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1221583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059489,
-    "wof:lastmodified":1795735131,
+    "wof:lastmodified":1795933177,
     "wof:name":"Qubodiyon",
     "wof:parent_id":1091916975,
     "wof:placetype":"locality",
